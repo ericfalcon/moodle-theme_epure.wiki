@@ -1,0 +1,1 @@
+Documentation d'[Épure](https://github.com/ericfalcon/moodle-theme_epure), tenue à jour dans le dossier `docs/` du dépôt : les modifications faites ici sont remplacées à la publication suivante. Documentation en anglais : [README](https://github.com/ericfalcon/moodle-theme_epure/blob/main/README.md).
