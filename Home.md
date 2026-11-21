@@ -24,8 +24,9 @@
 8. [IOMAD](IOMAD)
 9. [Accessibilité](Accessibilit%C3%A9) et [rapport de pré-audit](Pr%C3%A9-audit-d%E2%80%99accessibilit%C3%A9)
 10. [Tableau de bord de gestion](Tableau-de-bord-de-gestion)
-11. [Questions fréquentes](FAQ)
-12. [Développement](D%C3%A9veloppement) et [variables CSS `--epure-*`](Variables-CSS)
+11. [Données personnelles](Donn%C3%A9es-personnelles)
+12. [Questions fréquentes](FAQ)
+13. [Développement](D%C3%A9veloppement) et [variables CSS `--epure-*`](Variables-CSS)
 
 La documentation en anglais est dans le [README du thème](https://github.com/ericfalcon/moodle-theme_epure/blob/main/README.md).
 
