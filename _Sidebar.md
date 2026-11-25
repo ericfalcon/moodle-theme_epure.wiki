@@ -7,7 +7,7 @@
 5. [Activités aux couleurs de la marque](Activit%C3%A9s-aux-couleurs-de-la-marque)
 6. [Mode sombre, e-mails et mises à jour](Mode-sombre-et-e-mails)
 7. [Vocabulaire](Vocabulaire)
-8. [IOMAD](IOMAD)
+8. [IOMAD](IOMAD) et [entités par catégorie et cohorte](Entit%C3%A9s-par-cat%C3%A9gorie-et-cohorte)
 9. [Accessibilité](Accessibilit%C3%A9) et [rapport de pré-audit](Pr%C3%A9-audit-d%E2%80%99accessibilit%C3%A9)
 10. [Tableau de bord de gestion](Tableau-de-bord-de-gestion)
 11. [Données personnelles](Donn%C3%A9es-personnelles)
