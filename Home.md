@@ -23,11 +23,11 @@
 6. [Mode sombre, e-mails et mises à jour](Mode-sombre-et-e-mails)
 7. [Vocabulaire](Vocabulaire)
 8. [IOMAD](IOMAD) et [entités par catégorie et cohorte](Entit%C3%A9s-par-cat%C3%A9gorie-et-cohorte)
-9. [Accessibilité](Accessibilit%C3%A9) et [rapport de pré-audit](Pr%C3%A9-audit-d%E2%80%99accessibilit%C3%A9)
+9. [Accessibilité](Accessibilit%C3%A9), [rapport de pré-audit](Pr%C3%A9-audit-d%E2%80%99accessibilit%C3%A9) et [réparations de Moodle](R%C3%A9parations-de-Moodle)
 10. [Tableau de bord de gestion](Tableau-de-bord-de-gestion)
 11. [Données personnelles](Donn%C3%A9es-personnelles)
 12. [Questions fréquentes](FAQ)
-13. [Développement](D%C3%A9veloppement) et [variables CSS `--epure-*`](Variables-CSS)
+13. [Développement](D%C3%A9veloppement), [variables CSS `--epure-*`](Variables-CSS) et [guide de contribution](https://github.com/ericfalcon/moodle-theme_epure/blob/main/CONTRIBUTING.md)
 
 La documentation en anglais est dans le [README du thème](https://github.com/ericfalcon/moodle-theme_epure/blob/main/README.md).
 
