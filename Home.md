@@ -27,8 +27,9 @@
 10. [Accessibilité](Accessibilit%C3%A9), [rapport de pré-audit](Pr%C3%A9-audit-d%E2%80%99accessibilit%C3%A9) et [réparations de Moodle](R%C3%A9parations-de-Moodle)
 11. [Tableau de bord de gestion](Tableau-de-bord-de-gestion)
 12. [Données personnelles](Donn%C3%A9es-personnelles)
-13. [Questions fréquentes](FAQ)
-14. [Développement](D%C3%A9veloppement), [variables CSS `--epure-*`](Variables-CSS) et [guide de contribution](https://github.com/ericfalcon/moodle-theme_epure/blob/main/CONTRIBUTING.md)
+13. [Support et sécurité](Support-et-s%C3%A9curit%C3%A9) : compatibilité, versions, ce que le thème embarque, signaler un problème
+14. [Questions fréquentes](FAQ)
+15. [Développement](D%C3%A9veloppement), [variables CSS `--epure-*`](Variables-CSS) et [guide de contribution](https://github.com/ericfalcon/moodle-theme_epure/blob/main/CONTRIBUTING.md)
 
 La documentation en anglais est dans le [README du thème](https://github.com/ericfalcon/moodle-theme_epure/blob/main/README.md).
 
